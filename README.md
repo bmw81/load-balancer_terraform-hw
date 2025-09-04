@@ -16,7 +16,7 @@ terraform {
 }
 
 provider "yandex" {
-  token     = "t1.9euelZqKxpHMlsnHm5GRi5SJxp6Kke3rnpWamZ2Xx8edyZeKzc_KkZiQnpzl8_c9TBs6-e9WURtv_d3z9316GDr571ZRG2_9zef1656VmpyOiseNjpSTjJSbi87JzZjL7_zF656VmpyOiseNjpSTjJSbi87JzZjL.nl6CR1YwWcPDpkkj6PK1FgyubNlxWDVxUVvR2fiGds7uLkOo99MLtQdzZ5PNMBWFroOqB9-3YdcZ6OthO_SICA"
+  token     = "t1.9euelZqKxpHMlsnHm5GRi5SJxp6Kke3rnpWamZ2Xx8edyZeKzc_KkZiQnpzl8_c9TBs6-e9WURtv_d3z9316GDr571ZRG2_9zef1656VmpyOiseNjpSTjJSbi87JzZjL7_...
   cloud_id  = "b1g42vvurfj7l2uclca3"
   folder_id = "b1grbnd43egs57caqic6"
   zone      = "ru-central1-b"
